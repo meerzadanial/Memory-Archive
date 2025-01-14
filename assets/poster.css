@@ -1,10 +1,10 @@
 /* General Styles */
 * {
-  background-image: url("images/schale.jpg"); /* Background image for the page */
-  background-repeat: no-repeat; /* Prevent repeating the background */
-  background-position: center; /* Center the background image */
-  background-size: cover; /* Make the background cover the entire viewport */
-  background-attachment: fixed; /* Fix the background during scrolling */
+  background-image: url("../images/schale.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
   margin: 0;
 }
 

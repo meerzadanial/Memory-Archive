@@ -5,11 +5,11 @@
 
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.87);
-  background-image: url("images/schale.jpg"); /* Path to your image */
-  background-repeat: no-repeat; /* Prevent the image from repeating */
-  background-position: center; /* Center the image */
-  background-size: cover; /* Scale the image to cover the entire viewport */
-  background-attachment: fixed; /* Keep the image fixed during scrolling (optional) */
+  background-image: url("../images/schale.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
   margin: 0;
 
 
