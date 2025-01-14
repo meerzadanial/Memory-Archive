@@ -1,6 +1,6 @@
 /* General Styles */
 * {
-  background-image: url("/images/schale.jpg"); /* Background image for the page */
+  background-image: url("images/schale.jpg"); /* Background image for the page */
   background-repeat: no-repeat; /* Prevent repeating the background */
   background-position: center; /* Center the background image */
   background-size: cover; /* Make the background cover the entire viewport */
